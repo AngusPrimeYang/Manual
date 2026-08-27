@@ -5,6 +5,10 @@ manual for myself
 
 --
 
+## AWS
+
+* [OpenSearch maintain](https://github.com/AngusPrimeYang/Manual/blob/main/AWS/OpenSearch.md)
+
 ## dotNet
 
 ### Core
