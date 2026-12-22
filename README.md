@@ -1,5 +1,8 @@
 # Manual
-manual for myself
+
+Personal engineering notes — 
+Java / Spring, .NET Core / EF Core, AWS, JavaScript, and MS SQL Server. 
+Written for my future self; organized by topic below.
 
 ![800x_100_w-57d8cb957b857](https://user-images.githubusercontent.com/30335993/185799832-950abde4-5847-4228-a952-08d3c2a54723.jpg)
 
